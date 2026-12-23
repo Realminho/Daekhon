@@ -1,0 +1,118 @@
+2026-10-26 09:44:10.720 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Desktop\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-26 09:44:13.947 [INFO] FEEDBACK amr_charge:54->52
+2026-10-26 09:44:47.308 [INFO] FEEDBACK amr_charge:52->53
+2026-10-26 09:46:39.776 [INFO] FEEDBACK amr_charge:53->54
+2026-10-26 09:48:44.421 [INFO] FEEDBACK amr_charge:54->55
+2026-10-26 09:50:16.858 [INFO] FEEDBACK amr_charge:55->56
+2026-10-26 09:51:52.033 [INFO] FEEDBACK amr_charge:56->57
+2026-10-26 09:53:28.398 [INFO] FEEDBACK amr_charge:57->58
+2026-10-26 09:55:05.776 [INFO] FEEDBACK amr_charge:58->59
+2026-10-26 09:56:46.197 [INFO] FEEDBACK amr_charge:59->60
+2026-10-26 09:58:29.385 [INFO] FEEDBACK amr_charge:60->61
+2026-10-26 10:00:16.041 [INFO] FEEDBACK amr_charge:61->62
+2026-10-26 10:02:42.817 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:03:09.075 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:03:10.612 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:03:36.898 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:03:38.442 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:04:00.099 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:04:37.784 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:06:01.333 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:06:23.852 [INFO] FEEDBACK amr_charge:62->61
+2026-10-26 10:08:02.940 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:08:18.910 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:11:22.446 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:11:34.049 [INFO] FEEDBACK amr_charge:61->60
+2026-10-26 10:12:04.224 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:12:12.523 [INFO] FEEDBACK amr_charge:60->61
+2026-10-26 10:13:38.698 [INFO] FEEDBACK amr_charge:61->62
+2026-10-26 10:15:23.104 [INFO] FEEDBACK amr_charge:62->63
+2026-10-26 10:17:18.700 [INFO] FEEDBACK amr_charge:63->64
+2026-10-26 10:19:21.337 [INFO] FEEDBACK amr_charge:64->65
+2026-10-26 10:21:27.119 [INFO] FEEDBACK amr_charge:65->66
+2026-10-26 10:23:35.949 [INFO] FEEDBACK amr_charge:66->67
+2026-10-26 10:25:46.821 [INFO] FEEDBACK amr_charge:67->68
+2026-10-26 10:27:58.543 [INFO] FEEDBACK amr_charge:68->69
+2026-10-26 10:30:11.541 [INFO] FEEDBACK amr_charge:69->70
+2026-10-26 10:32:27.392 [INFO] FEEDBACK amr_charge:70->71
+2026-10-26 10:34:42.167 [INFO] FEEDBACK amr_charge:71->72
+2026-10-26 10:36:59.227 [INFO] FEEDBACK amr_charge:72->73
+2026-10-26 10:39:17.252 [INFO] FEEDBACK amr_charge:73->74
+2026-10-26 10:41:29.814 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-26 10:41:29.816 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-26 10:52:46.646 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Desktop\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-26 10:53:31.134 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:53:46.933 [INFO] FEEDBACK amr_moving:False->True
+2026-10-26 10:53:47.588 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:54:10.243 [INFO] FEEDBACK amr_moving:True->False
+2026-10-26 10:56:15.449 [INFO] FEEDBACK amr_charge:79->78
+2026-10-26 10:57:18.467 [INFO] FEEDBACK amr_moving:False->True
+2026-10-26 10:57:42.964 [INFO] FEEDBACK amr_currentP:'CP1'->'LM2'
+2026-10-26 10:57:47.333 [INFO] FEEDBACK amr_moving:True->False
+2026-10-26 10:58:18.055 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:58:41.229 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 10:58:53.977 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-26 10:58:53.980 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-26 11:18:12.066 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_26_카메라3_STALL미적용_v5_통합수정\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-26 11:18:13.391 [INFO] FEEDBACK amr_currentP:'LM2'->'CP1' · amr_charge:78->100
+2026-10-26 11:18:16.364 [INFO] FEEDBACK amr_charge:100->72
+2026-10-26 11:18:39.924 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-26 11:18:39.926 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-26 13:18:16.200 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_26_v5기준_도킹후충전유지_v8\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-26 13:18:17.473 [INFO] FEEDBACK amr_currentP:'LM2'->'LM5' · amr_charge:54->100
+2026-10-26 13:18:17.722 [INFO] FEEDBACK amr_currentP:'LM5'->'CP1'
+2026-10-26 13:18:20.686 [INFO] FEEDBACK amr_charge:100->60
+2026-10-26 13:18:26.977 [INFO] FEEDBACK amr_currentP:'CP1'->'LM5'
+2026-10-26 13:18:27.207 [INFO] FEEDBACK amr_currentP:'LM5'->'CP1'
+2026-10-26 13:19:07.412 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-26 13:19:07.415 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-26 14:42:04.511 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_26_v5기준_SQL도킹_PnP_CP출발수정_v9\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-26 14:42:05.826 [INFO] FEEDBACK amr_currentP:'CP1'->'LM3' · amr_charge:60->100
+2026-10-26 14:42:06.046 [INFO] FEEDBACK amr_currentP:'LM3'->'LM6'
+2026-10-26 14:42:09.007 [INFO] FEEDBACK amr_charge:100->38
+2026-10-26 14:43:05.605 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-26 14:43:05.608 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-26 16:10:45.400 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_26_v5기준_SQL도킹_PnP_CP출발수정_v9\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-26 16:10:47.844 [INFO] FEEDBACK amr_charge:31->30
+2026-10-26 16:10:50.755 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_26_v5기준_SQL도킹_PnP_CP출발수정_v9\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_26_v5기준_SQL도킹_PnP_CP출발수정_v9\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 16:10:52.363 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-26 16:10:52.364 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-26 16:16:57.040 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_26_v5기준_SQL도킹_PnP_CP출발수정_v9\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-26 16:17:06.794 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-26 16:17:06.796 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-26 16:42:03.060 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_26_v5기준_CP출발AUTO_도킹오류수정_v11\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-26 16:42:04.327 [INFO] FEEDBACK amr_currentP:'LM6'->'LM3' · amr_charge:29->100
+2026-10-26 16:42:04.568 [INFO] FEEDBACK amr_currentP:'LM3'->'CP1'
+2026-10-26 16:42:07.494 [INFO] FEEDBACK amr_charge:100->29
+2026-10-26 16:42:32.248 [INFO] FEEDBACK amr_currentP:'CP1'->'LM3'
+2026-10-26 16:42:32.693 [INFO] FEEDBACK amr_currentP:'LM3'->'CP1'
+2026-10-26 16:42:50.316 [INFO] FEEDBACK amr_moving:False->True
+2026-10-26 16:43:10.250 [INFO] FEEDBACK amr_currentP:'CP1'->'LM6'
+2026-10-26 16:43:17.891 [INFO] FEEDBACK amr_moving:True->False
+2026-10-26 16:43:30.436 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-26 16:43:30.439 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-26 17:29:48.739 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_26_v5기준_충전준비오류_CP출발수정_v12\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-26 17:29:50.261 [INFO] FEEDBACK amr_currentP:'LM6'->'LM3' · amr_charge:29->100
+2026-10-26 17:29:50.502 [INFO] FEEDBACK amr_currentP:'LM3'->'CP1'
+2026-10-26 17:29:53.428 [INFO] FEEDBACK amr_charge:100->16
+2026-10-26 17:30:23.408 [INFO] FEEDBACK amr_moving:False->True
+2026-10-26 17:30:42.175 [INFO] FEEDBACK amr_currentP:'CP1'->'LM6'
+2026-10-26 17:30:48.441 [INFO] FEEDBACK amr_moving:True->False
+2026-10-26 17:30:52.957 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDock
+2026-10-26 17:30:52.960 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDock · path=/seer/docking/action
+2026-10-26 19:39:07.384 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_26_v5기준_현재충전상태인정_v16\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-26 19:39:08.723 [INFO] FEEDBACK amr_currentP:'CP1'->'LM3' · amr_charge:36->100
+2026-10-26 19:39:08.975 [INFO] FEEDBACK amr_currentP:'LM3'->'LM4'
+2026-10-26 19:39:12.130 [INFO] FEEDBACK amr_charge:100->31
+2026-10-26 19:39:35.112 [INFO] FEEDBACK amr_currentP:'LM4'->'LM3'
+2026-10-26 19:39:35.344 [INFO] FEEDBACK amr_currentP:'LM3'->'LM4'
+2026-10-26 19:39:45.091 [INFO] FEEDBACK amr_moving:False->True
+2026-10-26 19:39:48.959 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_26_v5기준_현재충전상태인정_v16\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_26_v5기준_현재충전상태인정_v16\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 19:40:01.377 [INFO] FEEDBACK amr_currentP:'LM4'->'LM3'
+2026-10-26 19:40:03.407 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_26_v5기준_현재충전상태인정_v16\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_26_v5기준_현재충전상태인정_v16\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 19:40:06.803 [INFO] FEEDBACK amr_currentP:'LM3'->'LM2'
+2026-10-26 19:40:07.031 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_26_v5기준_현재충전상태인정_v16\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_26_v5기준_현재충전상태인정_v16\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-26 19:40:09.542 [INFO] FEEDBACK amr_currentP:'LM2'->'LM6'
+2026-10-26 19:40:13.604 [INFO] FEEDBACK amr_moving:True->False
+2026-10-26 19:40:21.959 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-26 19:40:21.962 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action

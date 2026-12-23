@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/jibot_client/__init__.py
+src/jibot_client/client.py
+src/jibot_client/recorder.py
+src/jibot_client.egg-info/PKG-INFO
+src/jibot_client.egg-info/SOURCES.txt
+src/jibot_client.egg-info/dependency_links.txt
+src/jibot_client.egg-info/top_level.txt

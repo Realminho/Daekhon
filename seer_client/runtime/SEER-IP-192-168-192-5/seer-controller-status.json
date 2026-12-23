@@ -1,0 +1,1 @@
+{"schema":1,"updated_at":1790140867.7819035,"current_station":"LM1","target_id":"LM1","task_status":4,"x":1963.7,"y":-29.9,"theta":0.20053522829578813,"robot_model":"AMB-300XS","robot_model_loaded":true,"robot_model_query_error":"","jack_supported":false,"jack_model_enabled":false,"jack_runtime_enabled":false,"jack_capability_reason":"robot.model Jack isEnabled=false/제어방식 none"}

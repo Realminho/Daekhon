@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "counts": {
+    "seerCameraDockPreview": 127,
+    "seerCameraDock": 227,
+    "seerCancelActiveAction": 111,
+    "seerResetActionErrors": 6,
+    "clearErrors": 2,
+    "seerPrepareExternalDeparture": 6,
+    "seerFinishExternalDeparture": 3,
+    "seerSetDO": 6,
+    "stateRequest": 1,
+    "clearInstantActions": 1,
+    "seerEmergencySwitch": 2
+  }
+}

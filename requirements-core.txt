@@ -1,0 +1,8 @@
+# Headless / no RealSense camera docking
+-r ./adaptor/requirements.txt
+-e ./amr-client-contract
+-e ./jibot-client
+-e ./seer_client
+
+# MS-SQL bridge (WebUI SQL menu)
+pyodbc>=5.1,<6

@@ -1,0 +1,27 @@
+{
+  "amr_ips": [
+    "192.168.20.222"
+  ],
+  "mqtt_host": "127.0.0.1",
+  "mqtt_port": 1883,
+  "sql": {
+    "server": "DESKTOP-03G32E5\\SQLEXPRESS",
+    "port": 1433,
+    "database": "DB_AMR",
+    "username": "daekhon",
+    "password": "1234",
+    "schema": "dbo",
+    "table": "TB_AMR",
+    "robot_id": "Lab2m",
+    "robot_key": "seer:R1",
+    "windows_auth": false,
+    "driver": "ODBC Driver 18 for SQL Server",
+    "poll_interval_sec": 0.2,
+    "command_timeout_sec": 900.0,
+    "encrypt": true,
+    "trust_server_certificate": true,
+    "auto_connect": false,
+    "startup_clear_commands": false,
+    "camera_dock_mode": "marker_charge_creep"
+  }
+}

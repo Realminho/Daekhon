@@ -1,0 +1,11 @@
+# SEER Adapter Client - one-command runtime dependencies
+# Run from this repository root:
+#   python -m pip install -r requirements.txt
+
+-r ./adaptor/requirements.txt
+-e ./amr-client-contract
+-e ./jibot-client
+-e ./seer_client[docking]
+
+# MS-SQL bridge (WebUI SQL menu)
+pyodbc>=5.1,<6

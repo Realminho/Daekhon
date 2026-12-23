@@ -1,0 +1,20 @@
+{
+  "server": "DESKTOP-03G32E5\\SQLEXPRESS",
+  "port": 1433,
+  "database": "DB_AMR",
+  "username": "daekhon",
+  "windows_auth": false,
+  "driver": "ODBC Driver 18 for SQL Server",
+  "schema": "dbo",
+  "table": "TB_AMR",
+  "robot_key": "seer",
+  "robot_id": "Lab2m",
+  "peer_robot_id": "",
+  "poll_interval_sec": 0.2,
+  "command_timeout_sec": 900.0,
+  "encrypt": true,
+  "trust_server_certificate": true,
+  "lock_webui": false,
+  "auto_connect": false,
+  "startup_clear_commands": false
+}

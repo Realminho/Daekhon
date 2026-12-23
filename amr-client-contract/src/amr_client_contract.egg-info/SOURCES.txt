@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/amr_client_contract/__init__.py
+src/amr_client_contract/contract.py
+src/amr_client_contract/enums.py
+src/amr_client_contract/markers.py
+src/amr_client_contract.egg-info/PKG-INFO
+src/amr_client_contract.egg-info/SOURCES.txt
+src/amr_client_contract.egg-info/dependency_links.txt
+src/amr_client_contract.egg-info/top_level.txt

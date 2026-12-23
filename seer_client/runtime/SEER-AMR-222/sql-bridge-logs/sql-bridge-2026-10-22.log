@@ -1,0 +1,299 @@
+2026-10-22 10:02:57.727 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_21_자동충전_통합수정_완료\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-22 10:02:59.183 [INFO] FEEDBACK amr_charge:31->100
+2026-10-22 10:03:02.162 [INFO] FEEDBACK amr_charge:100->17
+2026-10-22 10:03:32.088 [INFO] FEEDBACK amr_currentP:'CP1'->'LM5'
+2026-10-22 10:03:32.318 [INFO] FEEDBACK amr_currentP:'LM5'->'CP1'
+2026-10-22 10:04:05.520 [INFO] FEEDBACK amr_charge:17->18
+2026-10-22 10:05:49.770 [INFO] FEEDBACK amr_charge:18->19
+2026-10-22 10:07:35.326 [INFO] FEEDBACK amr_charge:19->20
+2026-10-22 10:09:18.584 [INFO] FEEDBACK amr_charge:20->21
+2026-10-22 10:11:03.092 [INFO] FEEDBACK amr_charge:21->22
+2026-10-22 10:12:47.500 [INFO] FEEDBACK amr_charge:22->23
+2026-10-22 10:14:32.905 [INFO] FEEDBACK amr_charge:23->24
+2026-10-22 10:16:17.092 [INFO] FEEDBACK amr_charge:24->25
+2026-10-22 10:18:01.413 [INFO] FEEDBACK amr_charge:25->26
+2026-10-22 10:19:45.803 [INFO] FEEDBACK amr_charge:26->27
+2026-10-22 10:21:31.082 [INFO] FEEDBACK amr_charge:27->28
+2026-10-22 10:23:14.477 [INFO] FEEDBACK amr_charge:28->29
+2026-10-22 10:24:59.729 [INFO] FEEDBACK amr_charge:29->30
+2026-10-22 10:26:44.094 [INFO] FEEDBACK amr_charge:30->31
+2026-10-22 10:28:28.581 [INFO] FEEDBACK amr_charge:31->32
+2026-10-22 10:30:12.851 [INFO] FEEDBACK amr_charge:32->33
+2026-10-22 10:30:47.105 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-22 10:30:47.108 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-22 11:30:29.808 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_22_카메라3_거리설정_PnP_FOV_통합수정\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-22 11:30:31.122 [INFO] FEEDBACK amr_currentP:'CP1'->'LM5' · amr_charge:33->100
+2026-10-22 11:30:31.345 [INFO] FEEDBACK amr_currentP:'LM5'->'CP1'
+2026-10-22 11:30:34.263 [INFO] FEEDBACK amr_charge:100->23
+2026-10-22 11:34:52.920 [INFO] FEEDBACK amr_charge:23->22
+2026-10-22 11:36:26.304 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-22 11:36:26.306 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-22 12:04:03.375 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_22_마커ROI_FOV미적용_v2_통합수정\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-22 12:04:04.693 [INFO] FEEDBACK amr_charge:22->100
+2026-10-22 12:04:07.830 [INFO] FEEDBACK amr_charge:100->18
+2026-10-22 12:04:12.537 [INFO] FEEDBACK amr_currentP:'CP1'->'LM5'
+2026-10-22 12:04:12.765 [INFO] FEEDBACK amr_currentP:'LM5'->'CP1'
+2026-10-22 12:04:47.127 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-22 12:04:47.130 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-22 12:39:02.080 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-22 12:39:03.404 [INFO] FEEDBACK amr_charge:18->100
+2026-10-22 12:39:06.312 [INFO] FEEDBACK amr_charge:100->31
+2026-10-22 12:40:02.436 [INFO] FEEDBACK amr_charge:31->32
+2026-10-22 12:40:09.489 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-22 12:40:09.492 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-22 12:50:19.841 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-22 12:50:33.794 [INFO] FEEDBACK amr_currentP:'CP1'->'LM5'
+2026-10-22 12:50:34.035 [INFO] FEEDBACK amr_currentP:'LM5'->'CP1'
+2026-10-22 12:50:36.317 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 12:51:16.523 [INFO] FEEDBACK amr_charge:33->34
+2026-10-22 12:52:33.371 [INFO] FEEDBACK amr_charge:34->35
+2026-10-22 12:53:52.453 [INFO] FEEDBACK amr_charge:35->36
+2026-10-22 12:55:11.394 [INFO] FEEDBACK amr_charge:36->37
+2026-10-22 12:56:30.303 [INFO] FEEDBACK amr_charge:37->38
+2026-10-22 12:57:51.314 [INFO] FEEDBACK amr_charge:38->39
+2026-10-22 12:59:11.390 [INFO] FEEDBACK amr_charge:39->40
+2026-10-22 13:00:31.338 [INFO] FEEDBACK amr_charge:40->41
+2026-10-22 13:00:57.048 [INFO] MOVE_REQUEST DB 명령 수신 · amr_move=1 · target=LM2
+2026-10-22 13:00:57.052 [INFO] MOVE_DEPARTURE amr_docking=0 확인 · Charge/Dock DO OFF 요청 · target=LM2
+2026-10-22 13:00:57.281 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM2 · actual=True
+2026-10-22 13:00:57.515 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM2 · actual=True
+2026-10-22 13:00:57.743 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM2 · actual=True
+2026-10-22 13:00:57.963 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM2 · actual=True
+2026-10-22 13:00:58.183 [INFO] MOVE_DEPARTURE_READY amr_docking=0 인터록 유지 / DO5 OFF 확인 · Path Nav 시작 · target=LM2
+2026-10-22 13:00:58.195 [INFO] MOVE_SENT AMR Path Nav 전송 · target=LM2 · order=SQL-001
+2026-10-22 13:00:58.653 [INFO] FEEDBACK amr_moving:False->True
+2026-10-22 13:01:28.352 [INFO] FEEDBACK amr_currentP:'CP1'->'LM2'
+2026-10-22 13:01:28.353 [INFO] MOVE_TARGET_REACHED Current Point가 target 도달 · target=LM2 · 완료 안정화 확인 중
+2026-10-22 13:01:32.254 [INFO] FEEDBACK amr_moving:True->False
+2026-10-22 13:01:32.254 [INFO] MOVE_COMPLETE 도착 확인 · target=LM2 · samples=18 · moving=False · complete=True 유지 / Daekhon ACK 대기
+2026-10-22 13:01:32.484 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:32.719 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:32.956 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:33.192 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:33.427 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:33.654 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:33.870 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:34.098 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:34.337 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:34.571 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:34.795 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:35.026 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:35.256 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:35.485 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:35.718 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:35.948 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:36.173 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:36.411 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:36.629 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:36.859 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:37.097 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:37.336 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:37.559 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:37.797 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:38.028 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:38.268 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:38.501 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:38.732 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:38.957 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:39.189 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:39.426 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:39.656 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:39.889 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM2
+2026-10-22 13:01:40.120 [INFO] MOVE_COMPLETE_ACK Daekhon ACK 확인 · amr_move=False · amr_targetP=빈값 · amr_move_complete True→False
+2026-10-22 13:01:40.124 [INFO] AUTO_CHARGE_RELEASE Daekhon handshake 종료 후 Auto Charge 재개 허용 · Daekhon complete ACK received
+2026-10-22 13:01:46.157 [INFO] DOCK_SENT Camera 메뉴 3번 marker_charge_creep LIVE 실행 · action=seerCameraDock-012
+2026-10-22 13:01:46.395 [INFO] FEEDBACK amr_moving:False->True
+2026-10-22 13:02:24.628 [INFO] FEEDBACK amr_charge:41->40
+2026-10-22 13:02:31.296 [INFO] FEEDBACK amr_currentP:'LM2'->'CP1'
+2026-10-22 13:03:28.743 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:03:30.782 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:03:43.552 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:03:49.032 [INFO] DOCK_COMPLETE Camera 3번 도킹 완료 · 충전 확인 · complete=True / Daekhon ACK 대기
+2026-10-22 13:03:49.254 [INFO] FEEDBACK amr_moving:True->False
+2026-10-22 13:03:49.254 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:49.480 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:49.704 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:49.939 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:50.164 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:50.388 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:50.624 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:50.847 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:51.073 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:51.307 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:51.540 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:51.771 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:52.013 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:52.239 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:52.466 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:52.683 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:52.908 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:53.144 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:53.378 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:53.610 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:53.841 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:54.074 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:54.285 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:54.517 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:54.750 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:54.991 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:55.220 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:55.445 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:55.673 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:55.903 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:56.125 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:56.355 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:56.590 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:56.832 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:57.073 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:57.304 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:57.538 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:57.772 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:58.010 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:58.232 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:58.458 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:58.679 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:58.912 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:59.146 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:59.378 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:59.609 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:03:59.835 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:00.068 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:00.291 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:00.525 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:00.748 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:00.979 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:01.217 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:01.448 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:01.681 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:01.914 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:02.143 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:02.380 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:02.600 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:02.842 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:03.073 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:03.300 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:03.535 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:03.767 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:03.985 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:04.221 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:04.448 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:04.667 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:04.901 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:05.128 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:05.350 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:05.585 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:05.816 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:06.050 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:06.277 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:06.505 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:06.724 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:06.958 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:07.199 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:07.413 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:07.644 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:07.879 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:08.112 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:08.345 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:08.580 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:08.815 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:09.041 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:09.282 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:09.509 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:09.742 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:09.972 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:10.210 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:10.428 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:10.646 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:10.870 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:11.104 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:11.337 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:11.570 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:11.804 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:12.027 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:12.257 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:12.473 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:12.699 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:12.921 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:13.165 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:13.389 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:13.608 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:13.841 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:14.081 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:14.315 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-22 13:04:14.550 [INFO] MOVE_COMPLETE_ACK Daekhon ACK 확인 · amr_move=False · amr_targetP=빈값 · amr_move_complete True→False
+2026-10-22 13:04:15.267 [INFO] FEEDBACK amr_charge:40->41
+2026-10-22 13:06:09.128 [INFO] FEEDBACK amr_charge:41->42
+2026-10-22 13:07:41.467 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:08:20.110 [INFO] FEEDBACK amr_charge:42->43
+2026-10-22 13:10:12.632 [INFO] FEEDBACK amr_charge:43->44
+2026-10-22 13:12:07.139 [INFO] FEEDBACK amr_charge:44->45
+2026-10-22 13:14:02.363 [INFO] FEEDBACK amr_charge:45->46
+2026-10-22 13:15:58.621 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:16:15.631 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:16:40.905 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:17:18.065 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:17:33.538 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:18:09.618 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:18:30.774 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:18:40.624 [INFO] FEEDBACK amr_charge:46->45
+2026-10-22 13:18:41.083 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:19:33.155 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:19:38.324 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:20:19.526 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:20:28.294 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:20:43.766 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:21:55.461 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:23:15.398 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:24:21.971 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:24:22.878 [INFO] FEEDBACK amr_charge:45->44
+2026-10-22 13:24:48.770 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:24:55.490 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:25:17.686 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:25:21.295 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:25:27.994 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:25:33.156 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:25:50.677 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:26:25.734 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:26:42.745 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:26:45.834 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:26:52.538 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:26:56.799 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-22 13:26:56.801 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-22 13:42:58.316 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-22 13:43:00.489 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 13:43:18.192 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-22 13:43:18.193 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-22 15:31:58.786 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Desktop\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-22 15:32:00.030 [INFO] FEEDBACK amr_currentP:'CP1'->'LM5'
+2026-10-22 15:32:00.257 [INFO] FEEDBACK amr_currentP:'LM5'->'CP1'
+2026-10-22 15:32:01.174 [INFO] FEEDBACK amr_charge:67->68
+2026-10-22 15:32:19.818 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-22 15:32:19.819 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-22 15:34:43.826 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Desktop\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-22 15:34:45.087 [INFO] FEEDBACK amr_charge:68->100
+2026-10-22 15:34:48.312 [INFO] FEEDBACK amr_charge:100->69
+2026-10-22 15:34:56.185 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-22 15:34:56.188 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-22 15:45:35.304 [INFO] TABLE_READY dbo.TB_AMR 준비 · amr_id=Lab2m
+2026-10-22 15:45:35.404 [INFO] CONNECT MS-SQL 자동동기화 시작 · DESKTOP-03G32E5\SQLEXPRESS / DB_AMR / dbo.TB_AMR / AMR=Lab2m
+2026-10-22 15:45:35.436 [INFO] FEEDBACK amr_charge:69->70
+2026-10-22 15:45:51.533 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-22 15:45:51.534 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-22 15:45:56.087 [INFO] TABLE_READY dbo.TB_AMR 준비 · amr_id=Lab2m
+2026-10-22 15:45:56.090 [INFO] CONNECT MS-SQL 자동동기화 시작 · DESKTOP-03G32E5\SQLEXPRESS / DB_AMR / dbo.TB_AMR / AMR=Lab2m
+2026-10-22 15:45:56.120 [INFO] FEEDBACK amr_charge:70->71
+2026-10-22 15:46:00.775 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-22 15:46:00.777 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-22 17:19:03.213 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Desktop\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-22 17:19:04.827 [INFO] FEEDBACK amr_currentP:'CP1'->'LM2' · amr_charge:71->100
+2026-10-22 17:19:07.305 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 17:19:07.987 [INFO] FEEDBACK amr_charge:100->55
+2026-10-22 17:19:24.461 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-22 17:19:24.464 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-22 19:14:23.734 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Desktop\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-22 19:14:34.097 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Desktop\\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-22 19:14:50.743 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-22 19:14:50.745 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-22 21:15:18.417 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Desktop\대곤_2026_10_22_카메라3_속도상향_v3_통합수정\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-22 21:15:28.825 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-22 21:15:28.827 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action

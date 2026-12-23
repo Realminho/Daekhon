@@ -1,0 +1,10 @@
+amr-client-contract
+prompt-toolkit<4,>=3.0
+
+[docking]
+numpy<3,>=1.24
+opencv-contrib-python<5,>=4.8
+pyrealsense2>=2.55
+
+[mssql]
+pyodbc<6,>=5.1

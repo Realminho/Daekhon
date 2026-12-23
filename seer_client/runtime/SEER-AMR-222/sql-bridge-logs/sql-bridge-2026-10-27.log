@@ -1,0 +1,934 @@
+2026-10-27 10:12:10.296 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_27_v5기준_카메라3_정렬막판급전진방지_v18\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-27 10:12:11.619 [INFO] FEEDBACK amr_currentP:'LM6'->'LM3' · amr_charge:31->100
+2026-10-27 10:12:11.864 [INFO] FEEDBACK amr_currentP:'LM3'->'LM1'
+2026-10-27 10:12:14.786 [INFO] FEEDBACK amr_charge:100->61
+2026-10-27 10:13:14.218 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-27 10:13:14.222 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-27 10:13:59.097 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_27_v5기준_카메라3_정렬막판급전진방지_v18\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-27 10:14:15.886 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-27 10:14:15.889 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-27 10:31:48.708 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_27_v5기준_카메라3_정렬막판급전진방지_v18\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-27 10:31:51.150 [INFO] FEEDBACK amr_charge:61->60
+2026-10-27 10:32:19.903 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDock
+2026-10-27 10:32:19.905 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDock · path=/seer/docking/action
+2026-10-27 10:39:31.895 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_27_v5기준_카메라3_정렬막판급전진방지_v18\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-27 10:39:34.137 [INFO] FEEDBACK amr_charge:61->60
+2026-10-27 10:39:44.032 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDock
+2026-10-27 10:39:44.034 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDock · path=/seer/docking/action
+2026-10-27 11:35:43.015 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_27_v18기준_카메라3_PREVIEW점유인계수정_v19\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-27 11:35:44.297 [INFO] FEEDBACK amr_currentP:'LM6'->'LM3' · amr_charge:60->100
+2026-10-27 11:35:44.544 [INFO] FEEDBACK amr_currentP:'LM3'->'LM1'
+2026-10-27 11:35:47.473 [INFO] FEEDBACK amr_charge:100->69
+2026-10-27 11:36:05.607 [INFO] FEEDBACK amr_charge:69->70
+2026-10-27 11:36:17.774 [INFO] FEEDBACK amr_currentP:'LM1'->'LM3'
+2026-10-27 11:36:17.998 [INFO] FEEDBACK amr_currentP:'LM3'->'LM1'
+2026-10-27 11:36:23.772 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-27 11:36:23.775 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-27 14:37:46.583 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_27_v18기준_카메라3_PREVIEW점유인계수정_v19\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-27 14:37:53.402 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-27 14:37:53.404 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-27 14:40:42.019 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_27_카메라3인계수정_v19\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-27 14:40:43.339 [INFO] FEEDBACK amr_currentP:'LM1'->'LM3'
+2026-10-27 14:40:43.577 [INFO] FEEDBACK amr_currentP:'LM3'->'LM1'
+2026-10-27 14:40:47.447 [INFO] FEEDBACK amr_charge:72->71
+2026-10-27 14:40:47.723 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-27 14:40:47.725 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-27 16:10:41.129 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_27_카메라3인계수정_v19\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-27 16:10:42.418 [INFO] FEEDBACK amr_currentP:'LM1'->'LM3'
+2026-10-27 16:10:42.874 [INFO] FEEDBACK amr_currentP:'LM3'->'LM1'
+2026-10-27 16:10:54.457 [INFO] DISCONNECT 비상정지 수동 실행 전 SQL 자동제어 연결 해제
+2026-10-27 16:10:54.458 [WARN] EMERGENCY 수동 비상정지 · path=/adapter/seer/action
+2026-10-27 16:20:40.145 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_27_카메라3인계수정_v19\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-27 16:20:43.418 [INFO] FEEDBACK amr_charge:64->62
+2026-10-27 16:21:50.710 [INFO] FEEDBACK amr_moving:False->True
+2026-10-27 16:21:59.146 [INFO] FEEDBACK amr_moving:True->False
+2026-10-27 16:22:07.898 [INFO] DOCK_SENT Camera 메뉴 3번 marker_charge_creep LIVE 실행 · action=seerCameraDock-194
+2026-10-27 16:22:08.135 [INFO] FEEDBACK amr_moving:False->True
+2026-10-27 16:22:33.173 [INFO] FEEDBACK amr_currentP:'LM6'->'LM1'
+2026-10-27 16:23:08.759 [INFO] DOCK_COMPLETE Camera 3번 도킹 완료 · 충전 확인 · complete=True / Daekhon ACK 대기
+2026-10-27 16:23:08.989 [INFO] FEEDBACK amr_moving:True->False
+2026-10-27 16:23:08.989 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:09.206 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:09.423 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:09.641 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:09.871 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:10.103 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:10.319 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:10.547 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:10.782 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:11.011 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:11.239 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:11.465 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:11.693 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:11.929 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:12.160 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:12.379 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:12.600 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:12.844 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:13.077 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:13.301 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:13.529 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:13.763 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:13.992 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:14.205 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:14.429 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:14.646 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:14.875 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:15.099 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:15.322 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:15.565 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:15.797 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:16.023 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:16.256 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:16.474 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:16.694 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:16.915 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:17.137 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:17.360 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:17.578 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:17.808 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:18.042 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:18.263 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:18.486 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:18.704 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:18.942 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:19.155 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:19.378 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:19.607 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:19.837 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:20.069 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:20.297 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:20.519 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:20.737 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:20.963 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:21.195 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:21.423 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:21.638 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:21.877 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:22.106 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:22.324 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:22.534 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:22.768 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:23.011 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:23.232 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:23.452 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:23.674 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:23.913 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:24.148 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:24.400 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:24.628 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:24.859 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:25.086 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:25.309 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:25.546 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:25.780 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:26.012 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:26.238 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:26.462 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:26.696 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:26.911 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:27.134 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:27.360 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:27.579 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:27.793 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:28.019 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:28.241 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:28.481 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:28.701 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:28.934 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:29.165 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:29.396 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:29.629 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:29.861 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:30.098 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:30.323 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:30.543 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:30.763 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:30.986 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:31.204 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:31.427 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:31.652 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:31.886 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:32.114 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:32.345 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:32.580 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:32.809 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:33.029 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:33.248 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:33.477 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:33.691 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:33.908 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:34.128 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:34.348 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:34.569 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:34.784 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:35.008 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:35.243 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:35.473 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:35.688 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:35.908 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:36.132 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:36.354 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:36.581 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:36.812 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:37.037 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:37.268 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:37.487 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:37.699 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:37.930 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:38.155 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:38.382 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:38.602 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:38.823 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:39.058 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:39.287 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:39.526 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:39.745 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:39.978 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:40.203 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:40.416 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:40.648 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:40.884 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:41.118 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:41.351 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:41.579 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:41.799 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:42.027 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:42.254 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:42.479 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:42.702 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:42.926 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:43.165 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:43.377 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:43.612 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:43.838 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:44.067 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:44.299 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:44.524 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:44.756 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:44.988 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:45.222 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:45.455 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:45.687 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:45.901 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:46.123 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:46.355 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:23:46.579 [INFO] MOVE_COMPLETE_ACK Daekhon ACK 확인 · amr_move=False · amr_targetP=빈값 · amr_move_complete True→False
+2026-10-27 16:24:05.006 [INFO] MOVE_REQUEST DB 명령 수신 · amr_move=1 · target=LM6
+2026-10-27 16:24:05.015 [INFO] MOVE_DEPARTURE amr_docking=0 확인 · Charge/Dock DO OFF 요청 · target=LM6
+2026-10-27 16:24:05.244 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM6 · actual=True
+2026-10-27 16:24:05.468 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM6 · actual=True
+2026-10-27 16:24:05.677 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM6 · actual=True
+2026-10-27 16:24:05.909 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM6 · actual=True
+2026-10-27 16:24:06.138 [INFO] MOVE_DEPARTURE_RETRY Charge DO/DO5 OFF 재요청 #2 · target=LM6
+2026-10-27 16:24:06.139 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM6 · actual=True
+2026-10-27 16:24:06.368 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM6 · actual=True
+2026-10-27 16:24:06.594 [INFO] MOVE_DEPARTURE_READY amr_docking=0 인터록 유지 / DO5 OFF 확인 · Path Nav 시작 · target=LM6
+2026-10-27 16:24:06.623 [INFO] MOVE_SENT AMR Path Nav 전송 · target=LM6 · order=SQL-002
+2026-10-27 16:24:08.206 [INFO] FEEDBACK amr_moving:False->True
+2026-10-27 16:24:18.142 [INFO] FEEDBACK amr_currentP:'LM1'->'LM6'
+2026-10-27 16:24:18.143 [INFO] MOVE_TARGET_REACHED Current Point가 target 도달 · target=LM6 · 완료 안정화 확인 중
+2026-10-27 16:24:24.398 [INFO] FEEDBACK amr_moving:True->False
+2026-10-27 16:24:24.398 [INFO] MOVE_COMPLETE 도착 확인 · target=LM6 · samples=29 · moving=False · complete=True 유지 / Daekhon ACK 대기
+2026-10-27 16:24:24.650 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:24.879 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:25.097 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:25.321 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:25.552 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:25.778 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:26.001 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:26.225 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:26.469 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:26.682 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:26.910 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:27.144 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:27.378 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:27.605 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:27.816 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:28.039 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:28.281 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:28.503 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:28.732 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:28.966 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:29.186 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:29.421 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:29.651 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:29.864 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:30.091 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:30.324 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:30.549 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:30.775 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:30.987 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:31.211 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:31.438 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:31.671 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:31.904 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:32.132 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:32.367 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:32.582 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:32.809 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:33.026 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:33.248 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:33.477 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:33.700 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:33.920 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:34.146 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:34.373 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:34.593 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:34.813 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:35.035 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:35.255 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:35.481 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:35.712 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:35.934 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:36.152 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:36.382 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:36.607 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:36.830 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:37.058 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:37.285 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:37.515 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:37.737 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:37.957 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:38.175 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:38.403 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:38.637 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:38.863 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:39.088 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:39.309 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:39.538 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:39.775 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:40.008 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:40.240 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:40.476 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:40.698 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:40.918 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:41.136 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:41.359 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:41.587 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:41.818 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:42.042 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:42.268 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:42.495 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:42.713 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:24:42.941 [INFO] MOVE_COMPLETE_ACK Daekhon ACK 확인 · amr_move=False · amr_targetP=빈값 · amr_move_complete True→False
+2026-10-27 16:24:42.946 [INFO] AUTO_CHARGE_RELEASE Daekhon handshake 종료 후 Auto Charge 재개 허용 · Daekhon complete ACK received
+2026-10-27 16:25:11.404 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_27_카메라3인계수정_v19\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_27_카메라3인계수정_v19\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-27 16:25:13.441 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_27_카메라3인계수정_v19\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_27_카메라3인계수정_v19\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-27 16:25:13.693 [INFO] DOCK_SENT Camera 메뉴 3번 marker_charge_creep LIVE 실행 · action=seerCameraDock-195
+2026-10-27 16:25:13.923 [INFO] FEEDBACK amr_moving:False->True
+2026-10-27 16:25:36.958 [INFO] FEEDBACK amr_currentP:'LM6'->'LM1'
+2026-10-27 16:26:09.070 [INFO] DOCK_COMPLETE Camera 3번 도킹 완료 · 충전 확인 · complete=True / Daekhon ACK 대기
+2026-10-27 16:26:09.297 [INFO] FEEDBACK amr_moving:True->False
+2026-10-27 16:26:09.297 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:09.533 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:09.748 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:09.982 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:10.203 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:10.432 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:10.655 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:10.888 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:11.117 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:11.348 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:11.583 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:11.812 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:12.037 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:12.256 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:12.483 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:12.701 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:12.930 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:13.162 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:13.387 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:13.617 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:13.834 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:14.065 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:14.297 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:14.547 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:14.776 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:14.996 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:15.212 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:15.432 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:15.650 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:15.877 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:16.111 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:16.340 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:16.554 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:16.780 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:17.011 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:17.240 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:17.458 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:17.680 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:17.905 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:18.142 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:18.379 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:18.612 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:18.835 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:19.070 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:19.296 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:19.531 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:19.757 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:19.995 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:20.218 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:20.436 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:20.655 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:20.877 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:21.101 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:21.329 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:21.547 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:21.778 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:22.013 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:22.238 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:22.454 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:22.671 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:22.901 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:23.135 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:23.367 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:26:23.597 [INFO] MOVE_COMPLETE_ACK Daekhon ACK 확인 · amr_move=False · amr_targetP=빈값 · amr_move_complete True→False
+2026-10-27 16:26:36.375 [INFO] MOVE_REQUEST DB 명령 수신 · amr_move=1 · target=LM6
+2026-10-27 16:26:36.385 [INFO] MOVE_DEPARTURE amr_docking=0 확인 · Charge/Dock DO OFF 요청 · target=LM6
+2026-10-27 16:26:36.612 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM6 · actual=True
+2026-10-27 16:26:36.831 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM6 · actual=True
+2026-10-27 16:26:37.050 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM6 · actual=True
+2026-10-27 16:26:37.282 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM6 · actual=True
+2026-10-27 16:26:37.526 [INFO] MOVE_DEPARTURE_RETRY Charge DO/DO5 OFF 재요청 #2 · target=LM6
+2026-10-27 16:26:37.526 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM6 · actual=True
+2026-10-27 16:26:37.760 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM6 · actual=True
+2026-10-27 16:26:37.993 [INFO] MOVE_DEPARTURE_READY amr_docking=0 인터록 유지 / DO5 OFF 확인 · Path Nav 시작 · target=LM6
+2026-10-27 16:26:38.009 [INFO] MOVE_SENT AMR Path Nav 전송 · target=LM6 · order=SQL-003
+2026-10-27 16:26:39.583 [INFO] FEEDBACK amr_moving:False->True
+2026-10-27 16:26:48.186 [INFO] FEEDBACK amr_currentP:'LM1'->'LM6'
+2026-10-27 16:26:48.186 [INFO] MOVE_TARGET_REACHED Current Point가 target 도달 · target=LM6 · 완료 안정화 확인 중
+2026-10-27 16:26:54.515 [INFO] FEEDBACK amr_moving:True->False
+2026-10-27 16:26:54.517 [INFO] MOVE_COMPLETE 도착 확인 · target=LM6 · samples=29 · moving=False · complete=True 유지 / Daekhon ACK 대기
+2026-10-27 16:26:54.750 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:54.982 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:55.198 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:55.449 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:55.669 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:55.889 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:56.112 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:56.327 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:56.551 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:56.771 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:56.993 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:57.212 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:57.437 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:57.665 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:57.888 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:58.110 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:58.342 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:58.567 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:58.797 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:59.016 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:59.232 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:59.461 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:59.687 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:26:59.900 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:00.128 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:00.346 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:00.573 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:00.795 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:01.020 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:01.242 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:01.470 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:01.697 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:01.916 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:02.143 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:02.362 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:02.597 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:02.819 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:03.041 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:03.270 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:03.498 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:03.717 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:03.940 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:04.153 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:04.382 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:04.609 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:04.833 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:05.053 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:05.274 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:05.506 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:05.732 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:05.948 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:06.166 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:06.387 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:06.607 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:27:06.838 [INFO] MOVE_COMPLETE_ACK Daekhon ACK 확인 · amr_move=False · amr_targetP=빈값 · amr_move_complete True→False
+2026-10-27 16:27:06.861 [INFO] AUTO_CHARGE_RELEASE Daekhon handshake 종료 후 Auto Charge 재개 허용 · Daekhon complete ACK received
+2026-10-27 16:27:10.058 [INFO] DOCK_SENT Camera 메뉴 3번 marker_charge_creep LIVE 실행 · action=seerCameraDock-196
+2026-10-27 16:27:10.285 [INFO] FEEDBACK amr_moving:False->True
+2026-10-27 16:27:35.904 [INFO] FEEDBACK amr_currentP:'LM6'->'LM1'
+2026-10-27 16:28:06.799 [INFO] FEEDBACK amr_charge:62->61
+2026-10-27 16:28:09.341 [INFO] FEEDBACK amr_charge:61->62
+2026-10-27 16:28:09.342 [INFO] DOCK_COMPLETE Camera 3번 도킹 완료 · 충전 확인 · complete=True / Daekhon ACK 대기
+2026-10-27 16:28:09.570 [INFO] FEEDBACK amr_moving:True->False
+2026-10-27 16:28:09.570 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:09.799 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:10.034 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:10.270 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:10.509 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:10.731 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:10.957 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:11.175 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:11.414 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:11.640 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:11.860 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:12.091 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:12.319 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:12.541 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:12.769 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:12.983 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:13.204 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:13.435 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:13.658 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:13.881 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:14.121 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:14.354 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:14.595 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:14.817 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:15.045 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:15.265 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:15.490 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:15.726 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:15.942 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:16.158 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:16.382 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:16.613 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:16.830 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:17.043 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:17.268 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:17.496 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:17.721 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:17.945 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:18.172 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:18.410 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:18.632 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:18.855 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:19.072 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:19.305 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:19.532 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:19.762 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:19.984 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:20.210 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:20.440 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:20.667 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:20.886 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:21.113 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:21.346 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:21.583 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:21.815 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:22.040 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:22.264 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:22.510 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:22.750 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:22.970 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:23.196 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:23.416 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:23.638 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:23.866 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:24.099 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:24.319 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:24.564 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:24.797 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:25.024 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:25.242 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:25.488 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:25.701 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:25.924 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:26.140 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:26.358 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:26.592 [INFO] FEEDBACK amr_charge:62->61
+2026-10-27 16:28:26.593 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:26.807 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:27.035 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:27.265 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:27.491 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:27.493 [WARN] DOCK_SNAPSHOT_ERROR SQL DO5 snapshot write failed: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\admin\\Downloads\\대곤_2026_10_27_카메라3인계수정_v19\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json.tmp' -> 'C:\\Users\\admin\\Downloads\\대곤_2026_10_27_카메라3인계수정_v19\\대곤 최종 도킹 성공_26_10_10\\Lab2M_Marker_Separate_Target_Folders\\seer_client\\runtime\\SEER-AMR-222\\seer-sql-dock-live.json'
+2026-10-27 16:28:27.722 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:27.953 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:28.173 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:28.405 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:28.630 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:28.848 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:29.064 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:29.286 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:29.533 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:29.746 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=Dock
+2026-10-27 16:28:29.973 [INFO] MOVE_COMPLETE_ACK Daekhon ACK 확인 · amr_move=False · amr_targetP=빈값 · amr_move_complete True→False
+2026-10-27 16:28:35.810 [INFO] MOVE_REQUEST DB 명령 수신 · amr_move=1 · target=LM6
+2026-10-27 16:28:35.824 [INFO] MOVE_DEPARTURE amr_docking=0 확인 · Charge/Dock DO OFF 요청 · target=LM6
+2026-10-27 16:28:36.055 [INFO] MOVE_DEPARTURE_WAIT DO5 OFF 확인 대기 · target=LM6 · actual=True
+2026-10-27 16:28:36.279 [INFO] MOVE_DEPARTURE_READY amr_docking=0 인터록 유지 / DO5 OFF 확인 · Path Nav 시작 · target=LM6
+2026-10-27 16:28:36.295 [INFO] MOVE_SENT AMR Path Nav 전송 · target=LM6 · order=SQL-004
+2026-10-27 16:28:38.756 [INFO] FEEDBACK amr_moving:False->True
+2026-10-27 16:28:47.291 [INFO] FEEDBACK amr_currentP:'LM1'->'LM6'
+2026-10-27 16:28:47.291 [INFO] MOVE_TARGET_REACHED Current Point가 target 도달 · target=LM6 · 완료 안정화 확인 중
+2026-10-27 16:28:53.177 [INFO] FEEDBACK amr_moving:True->False
+2026-10-27 16:28:53.177 [INFO] MOVE_COMPLETE 도착 확인 · target=LM6 · samples=27 · moving=False · complete=True 유지 / Daekhon ACK 대기
+2026-10-27 16:28:53.411 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:53.632 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:53.853 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:54.070 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:54.301 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:54.531 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:54.760 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:55.021 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:55.248 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:55.468 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:55.687 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:55.917 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:56.176 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:56.419 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:56.636 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:56.854 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:57.075 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:57.305 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:57.524 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:57.744 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:57.964 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:58.197 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:58.424 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:58.633 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:58.857 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:59.085 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:59.311 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:59.530 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:59.747 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:28:59.957 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:00.187 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:00.418 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:00.635 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:00.857 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:01.087 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:01.301 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:01.532 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:01.746 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:01.965 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:02.203 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:02.420 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:02.636 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:02.854 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:03.082 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:03.312 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:03.535 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:03.765 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:03.985 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:04.211 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:04.436 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:04.675 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:04.909 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:05.146 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:05.375 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:05.602 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:05.831 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:06.064 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:06.286 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:06.516 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:06.732 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:06.949 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:07.176 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:07.399 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:07.634 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:07.871 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:08.111 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:08.338 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:08.571 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:08.784 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:09.007 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:09.237 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:09.462 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:09.690 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:09.921 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:10.166 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:10.385 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:10.608 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:10.830 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:11.063 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:11.287 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:11.522 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:11.744 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:11.959 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:12.185 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:12.406 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:12.630 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:12.863 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:13.107 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:13.337 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:13.570 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:13.797 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:14.028 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:14.255 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:14.478 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:14.711 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:14.945 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:15.172 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:15.402 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:15.620 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:15.841 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:16.068 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:16.310 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:16.543 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:16.779 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:17.014 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:17.250 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:17.474 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:17.708 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:17.936 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:18.164 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:18.400 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:18.633 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:18.853 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:19.073 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:19.309 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:19.543 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:19.767 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:19.986 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:20.209 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:20.431 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:20.659 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:20.886 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:21.121 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:21.349 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:21.576 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:21.805 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:22.031 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:22.276 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:22.492 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:22.723 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:22.946 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:23.178 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:23.415 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:23.629 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:23.854 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:24.071 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:24.286 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:24.527 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:24.751 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:24.973 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:25.215 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:25.437 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:25.667 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:25.901 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:26.126 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:26.360 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:26.580 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:26.810 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:27.040 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:27.285 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:27.516 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:27.741 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:27.954 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:28.174 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:28.400 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:28.627 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:28.854 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:29.088 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:29.324 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:29.551 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:29.774 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:29.994 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:30.237 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:30.455 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:30.690 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:30.918 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:31.148 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:31.389 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:31.621 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:31.855 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:32.083 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:32.316 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:32.540 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:32.762 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:32.985 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:33.213 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:33.447 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:33.668 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:33.895 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:34.130 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:34.372 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:34.600 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:34.836 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:35.051 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:35.273 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:35.524 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:35.749 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:35.983 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:36.215 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:36.446 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:36.659 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:36.892 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:37.112 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:37.343 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:37.570 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:37.804 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:38.031 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:38.250 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:38.481 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:38.711 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:38.943 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:39.168 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:39.401 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:39.629 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:39.851 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:40.088 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:40.326 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:40.551 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:40.774 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:41.003 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:41.215 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:41.454 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:41.686 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:41.922 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:42.152 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:42.396 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:42.625 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:42.859 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:43.081 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:43.315 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:43.546 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:43.772 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:43.995 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:44.227 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:44.471 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:44.691 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:44.919 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:45.151 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:45.374 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:45.609 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:45.838 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:46.068 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:46.288 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:46.543 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:46.782 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:47.008 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:47.230 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:47.451 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:47.679 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:47.899 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:48.118 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:48.335 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:48.572 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:48.806 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:49.033 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:49.245 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:49.476 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:49.703 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:49.925 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:50.154 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:50.376 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:50.605 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:50.831 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:51.054 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:51.277 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:51.515 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:51.732 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:51.955 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:52.196 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:52.429 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:52.661 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:52.894 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:53.125 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:53.343 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:53.565 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:53.796 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:54.008 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:54.230 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:54.457 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:54.689 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:54.903 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:55.125 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:55.341 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:55.596 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:55.813 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:56.035 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:56.264 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:56.494 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:56.713 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:56.934 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:57.152 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:57.380 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:57.617 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:57.843 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:58.078 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:58.287 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:58.527 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:58.746 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:58.969 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:59.184 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:59.412 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:59.642 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:29:59.873 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:30:00.102 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:30:00.337 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:30:00.572 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:30:00.808 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:30:01.031 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:30:01.088 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDock
+2026-10-27 16:30:01.089 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDock · path=/seer/docking/action
+2026-10-27 16:31:05.330 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_27_카메라3인계수정_v19\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-27 16:31:05.550 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:05.772 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:05.994 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:06.200 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:06.407 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:06.616 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:06.834 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:07.071 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:07.310 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:07.537 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:07.760 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:07.983 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:08.201 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:08.423 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:08.641 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:08.861 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:09.095 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:09.326 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:09.563 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:09.791 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:10.017 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:10.248 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:10.468 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:10.700 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:10.916 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:11.146 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:11.375 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:11.600 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:11.817 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:12.048 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 16:31:12.146 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-27 16:31:12.148 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action
+2026-10-27 17:12:23.397 [INFO] INIT SQL Bridge 준비 · config=C:\Users\admin\Downloads\대곤_2026_10_27_카메라3인계수정_v19_도킹제일베스트\대곤 최종 도킹 성공_26_10_10\Lab2M_Marker_Separate_Target_Folders\seer_client\runtime\SEER-AMR-222\seer-sql-bridge.json
+2026-10-27 17:12:23.623 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:23.837 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:24.057 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:24.272 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:24.491 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:24.745 [INFO] FEEDBACK amr_currentP:'LM1'->'LM3'
+2026-10-27 17:12:24.745 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:24.998 [INFO] FEEDBACK amr_currentP:'LM3'->'LM1'
+2026-10-27 17:12:24.998 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:25.243 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:25.493 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:25.741 [INFO] FEEDBACK amr_charge:72->74
+2026-10-27 17:12:25.742 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:25.986 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:26.232 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:26.484 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:26.734 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:26.983 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:27.207 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:27.452 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:27.704 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:27.957 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:28.216 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:28.475 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:28.743 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:28.971 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:29.201 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:29.429 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:29.667 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:29.900 [INFO] MOVE_COMPLETE_HOLD 완료 ACK 대기 · complete=True 유지 · move=True · target=LM6
+2026-10-27 17:12:30.040 [INFO] DISCONNECT 수동 명령 실행을 위해 SQL 자동제어 연결 해제 · seerCameraDockPreview
+2026-10-27 17:12:30.041 [WARN] MANUAL_OVERRIDE SQL 연결 해제 후 수동 명령 허용 · seerCameraDockPreview · path=/seer/docking/action

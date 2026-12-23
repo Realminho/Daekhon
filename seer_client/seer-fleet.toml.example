@@ -1,0 +1,59 @@
+# One [[robot]] block = one SEER AMR.
+# vehicle_ip is the AMR's existing address. The autonomous charger automatically
+# inherits that IP from this robot block; DO NOT enter a second AMR_IP value.
+# Charging settings below can be different for every AMR.
+
+[[robot]]
+id = "SEER-REAL-001"
+simulator = false
+vehicle_ip = "192.168.192.5"
+state_port = 19204
+control_port = 19205
+task_port = 19206
+config_port = 19207
+other_port = 19210
+auto_start = true
+
+# Autonomous charging for this AMR
+auto_charge_enabled = true
+charge_cp = "CP1"
+low_soc = 70.0
+high_soc = 80.0
+charge_do = 2
+docked_signal_do = 5
+poll_interval_sec = 0.5
+dock_confirm_count = 3
+reconnect_delay_sec = 3.0
+dock_position_tolerance_mm = 3.0
+dock_angle_tolerance_deg = 0.3
+dock_release_position_tolerance_mm = 15.0
+dock_release_angle_tolerance_deg = 1.0
+post_push_enabled = false
+post_push_distance_mm = 20.0
+post_push_speed_mps = 0.02
+
+# Add another [[robot]] block and configure its charging policy independently.
+# [[robot]]
+# id = "SEER-REAL-002"
+# simulator = false
+# vehicle_ip = "192.168.192.6"
+# auto_start = true
+# auto_charge_enabled = true
+# charge_cp = "CP2"
+# low_soc = 30.0
+# high_soc = 80.0
+# charge_do = 2
+# docked_signal_do = 5
+# poll_interval_sec = 0.5
+# dock_confirm_count = 3
+# reconnect_delay_sec = 3.0
+# dock_position_tolerance_mm = 3.0
+# dock_angle_tolerance_deg = 0.3
+# dock_release_position_tolerance_mm = 15.0
+# dock_release_angle_tolerance_deg = 1.0
+# post_push_enabled = false
+# post_push_distance_mm = 20.0
+# post_push_speed_mps = 0.02
+post_push_enabled = false
+post_push_distance_mm = 20.0
+post_push_speed_mps = 0.02
